@@ -23,6 +23,7 @@ Maintained by the team behind [GeoBuddy](https://geobuddy.co). Competitors are l
 - [Semrush AI Search Visibility Checker](https://www.semrush.com/ai-visibility/) - Free look at ChatGPT, Gemini and AI Overviews visibility.
 - [HubSpot AEO Grader](https://www.hubspot.com/aeo-grader) - Composite score across ChatGPT, Perplexity and Gemini.
 - [LLM Pulse free tools](https://llmpulse.ai/) - Standalone AI visibility report, robots.txt/crawlability checker, llms.txt generator.
+- [CrawlCheck](https://crawlcheck.io) - Free check that gives a site an A to F grade on what AI crawlers and agents can reach and read, and names the top fix. No sign-up.
 
 ## Monitoring platforms
 
